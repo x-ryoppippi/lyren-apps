@@ -48,7 +48,7 @@ let proj_key := (
   name   : string,
   slot_k : u32,
   tag    : u64,
-  prefix : string
+  prefix : string,
 )
 
 let stage := (
@@ -72,12 +72,12 @@ let plan := (
   fstages : vec fast_stage,
   is_each : bool,
   is_fast : bool,
-  wanted  : u64
+  wanted  : u64,
 )
 
 let mode := (
   raw     : bool,
-  compact : bool
+  compact : bool,
 )
 
 // Flat arena-backed JSON DOM for general fallback (zero recursive sum types).
@@ -93,13 +93,13 @@ let jnode := (
 
 let jpair := (
   key : string,
-  val : u32
+  val : u32,
 )
 
 let jdoc := (
   nodes : vec jnode,
   elems : vec u32,
-  pairs : vec jpair
+  pairs : vec jpair,
 )
 
 // --- Low-level byte & SIMD helpers ---
@@ -907,7 +907,7 @@ let parse_proj_keys :
       name   := "${k}",
       slot_k := sk,
       tag    := (u64 1) << (sk & 63),
-      prefix := make_proj_prefix compact first k
+      prefix := make_proj_prefix compact first k,
     );
     match vec.push pk dst with
       | err _ -> fail (oom ())
@@ -1041,7 +1041,7 @@ let make_plan :
       fstages := fstages,
       is_each := is_each,
       is_fast := is_fast,
-      wanted  := wanted
+      wanted  := wanted,
     )
   )
 
@@ -1235,7 +1235,7 @@ let run_fallback_bytes :
       jdoc (
         nodes := vec.empty_in room (),
         elems := vec.empty_in room (),
-        pairs := vec.empty_in room ()
+        pairs := vec.empty_in room (),
       )
     );
     let root := parse_doc room data doc;
@@ -1355,7 +1355,7 @@ let span := (
   stop   : u32,
   start  : u32,
   end    : u32,
-  number : i64
+  number : i64,
 )
 
 let empty_span : u32 -> span :=
@@ -1416,7 +1416,7 @@ let scan_value_and_store :
               stop   := stop,
               start  := start,
               end    := e,
-              number := n
+              number := n,
             );
             e
           )
@@ -1635,7 +1635,7 @@ let run_document_checked :
       jdoc (
         nodes := vec.empty_in room (),
         elems := vec.empty_in room (),
-        pairs := vec.empty_in room ()
+        pairs := vec.empty_in room (),
       )
     );
     match with (attempt string) (parse_doc room data doc) with

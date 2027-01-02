@@ -192,7 +192,7 @@ let count_block16 :
       breaks := u64 breaks,
       runs   := u64 runs,
       size   := u64 n,
-      width  := width
+      width  := width,
     );
     (added sum part, open_word, last)
   )
@@ -226,7 +226,7 @@ let count_block32 :
       breaks := u64 breaks,
       runs   := u64 runs,
       size   := u64 n,
-      width  := width
+      width  := width,
     );
     (added sum part, open_word, last)
   )
@@ -445,35 +445,35 @@ let words_chunk16 :
   | _ _ _ _ _ 0 prev a0 a1 a2 a3 data -> (
     sum16 a0 + sum16 a1 + sum16 a2 + sum16 a3,
     prev,
-    data
+    data,
   )
   | sp nine five one z steps prev a0 a1 a2 a3 data when 64 ≤ slice.len data -> (
     let v0 := simd.load data[0..16];
     let m0 := simd.or (simd.eq v0 sp) (simd.lt_u (v0 - nine) five);
     let w0 := select_lanes m0 one z;
     let p0 := simd.shuffle (
-      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30
+      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,
     ) prev w0;
     let c0 := select_lanes m0 z p0;
     let v1 := simd.load data[16..32];
     let m1 := simd.or (simd.eq v1 sp) (simd.lt_u (v1 - nine) five);
     let w1 := select_lanes m1 one z;
     let p1 := simd.shuffle (
-      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30
+      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,
     ) w0 w1;
     let c1 := select_lanes m1 z p1;
     let v2 := simd.load data[32..48];
     let m2 := simd.or (simd.eq v2 sp) (simd.lt_u (v2 - nine) five);
     let w2 := select_lanes m2 one z;
     let p2 := simd.shuffle (
-      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30
+      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,
     ) w1 w2;
     let c2 := select_lanes m2 z p2;
     let v3 := simd.load data[48..64];
     let m3 := simd.or (simd.eq v3 sp) (simd.lt_u (v3 - nine) five);
     let w3 := select_lanes m3 one z;
     let p3 := simd.shuffle (
-      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30
+      15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,
     ) w2 w3;
     let c3 := select_lanes m3 z p3;
     words_chunk16 sp nine five one z (
@@ -483,7 +483,7 @@ let words_chunk16 :
   | _ _ _ _ _ _ prev a0 a1 a2 a3 data -> (
     sum16 a0 + sum16 a1 + sum16 a2 + sum16 a3,
     prev,
-    data
+    data,
   )
 
 let words_loop16 :
