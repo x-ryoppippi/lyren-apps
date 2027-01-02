@@ -4,13 +4,13 @@
 <rect width="1190" height="1618" fill="#ffffff" rx="12"/>
 <g font-family="system-ui, -apple-system, sans-serif" fill="#172033" font-size="14">
 <text x="24" y="36" font-size="22" font-weight="700">Apple silicon · macOS</text>
-<text x="1166" y="35" text-anchor="end" fill="#475569">2027-01-01 · 4914d2303d</text>
+<text x="1166" y="35" text-anchor="end" fill="#475569">2027-01-02 · 82b0bb255a</text>
 <text x="24" y="61" fill="#475569" font-size="13">Apple M1 (Virtual) · macos-15 · 3 visible CPUs  ·  6 runs  ·  median ms  ·  shorter is faster</text>
-<text x="24" y="82" fill="#64748b" font-size="12.5">Lyren 3954c61d2f05  ·  Blood 0.0.26 / 3f40e349e1</text>
-<rect x="24" y="96" width="166" height="28" rx="14.0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/><text x="107.0" y="114.0" fill="#0369a1" font-size="12.5" font-weight="700" text-anchor="middle">Fastest: Lyren 19/27</text>
-<rect x="200" y="96" width="124" height="28" rx="14.0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/><text x="262.0" y="114.0" fill="#be3a50" font-size="12.5" font-weight="700" text-anchor="middle">Blood 8/27</text>
+<text x="24" y="82" fill="#64748b" font-size="12.5">Lyren 5ed0d832bb16  ·  Blood 0.0.26 / 3f40e349e1</text>
+<rect x="24" y="96" width="166" height="28" rx="14.0" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/><text x="107.0" y="114.0" fill="#0369a1" font-size="12.5" font-weight="700" text-anchor="middle">Fastest: Lyren 22/27</text>
+<rect x="200" y="96" width="124" height="28" rx="14.0" fill="#ffe4e6" stroke="#fda4af" stroke-width="1"/><text x="262.0" y="114.0" fill="#be3a50" font-size="12.5" font-weight="700" text-anchor="middle">Blood 5/27</text>
 <rect x="334" y="96" width="136" height="28" rx="14.0" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="402.0" y="114.0" fill="#64748b" font-size="12.5" font-weight="700" text-anchor="middle">Reference 0/27</text>
-<rect x="486" y="96" width="196" height="28" rx="14.0" fill="#dcfce7" stroke="#86efac" stroke-width="1"/><text x="584.0" y="114.0" fill="#15803d" font-size="12.5" font-weight="700" text-anchor="middle">Lyren beats Blood: 19/27</text>
+<rect x="486" y="96" width="196" height="28" rx="14.0" fill="#dcfce7" stroke="#86efac" stroke-width="1"/><text x="584.0" y="114.0" fill="#15803d" font-size="12.5" font-weight="700" text-anchor="middle">Lyren beats Blood: 22/27</text>
 <rect x="692" y="96" width="214" height="28" rx="14.0" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/><text x="799.0" y="114.0" fill="#166534" font-size="12.5" font-weight="700" text-anchor="middle">Lyren beats Ref: 26/27</text>
 <rect y="140" width="1190" height="34" fill="#edf2f7"/>
 <text x="24" y="162" font-weight="600" fill="#334155">Command / workload</text>
@@ -24,339 +24,339 @@
 <text x="24" y="207" font-weight="700">awk</text>
 <text x="78" y="207" fill="#334155">tsv_sum</text>
 <rect x="228" y="190" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="206.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="184" width="38.69" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="184" width="38.49" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="190" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="207" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">10.966</text>
-<rect x="344" y="197" width="41.78" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="207" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">11.842</text>
+<text x="784" y="207" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">9.556</text>
+<rect x="344" y="197" width="43.98" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="207" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">10.918</text>
 <rect x="344" y="209" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="207" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">96.375</text>
-<text x="1056" y="207" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.08×</text>
+<text x="980" y="207" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">84.415</text>
+<text x="1056" y="207" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.14×</text>
 <text x="1166" y="207" text-anchor="end" fill="#475569" font-size="13">gawk</text>
 <rect y="228" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="259" font-weight="700">awk</text>
 <text x="78" y="259" fill="#334155">csv_errors</text>
 <rect x="228" y="242" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="258.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="236" width="35.15" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="236" width="39.20" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="242" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="259" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">14.564</text>
-<rect x="344" y="249" width="114.44" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="259" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">47.418</text>
+<text x="784" y="259" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">15.535</text>
+<rect x="344" y="249" width="100.55" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="259" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">39.846</text>
 <rect x="344" y="261" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="259" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">140.879</text>
-<text x="1056" y="259" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">3.26×</text>
+<text x="980" y="259" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">134.736</text>
+<text x="1056" y="259" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">2.56×</text>
 <text x="1166" y="259" text-anchor="end" fill="#475569" font-size="13">gawk</text>
 <text x="24" y="311" font-weight="700">diff</text>
 <text x="78" y="311" fill="#334155">unified50k</text>
-<rect x="228" y="294" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="310.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="289" width="173.33" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="311" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">4.977</text>
-<rect x="344" y="300" width="162.64" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
-<rect x="798" y="294" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="311" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">4.671</text>
+<rect x="228" y="294" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="310.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
+<rect x="344" y="288" width="158.13" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="700" y="294" width="90" height="24" rx="5" fill="#e0f2fe"/>
+<text x="784" y="311" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">4.106</text>
+<rect x="344" y="301" width="172.29" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="311" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">4.474</text>
 <rect x="344" y="313" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="311" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">9.764</text>
-<text x="1056" y="311" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.94×</text>
+<text x="980" y="311" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.829</text>
+<text x="1056" y="311" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.09×</text>
 <text x="1166" y="311" text-anchor="end" fill="#475569" font-size="13">diff</text>
 <rect y="332" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="363" font-weight="700">du</text>
 <text x="78" y="363" fill="#334155">tree_sb_1t</text>
 <rect x="228" y="346" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="362.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="340" width="142.45" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="340" width="113.19" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="346" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="363" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">11.290</text>
-<rect x="344" y="353" width="156.29" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="363" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">12.386</text>
+<text x="784" y="363" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">9.541</text>
+<rect x="344" y="353" width="120.90" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="363" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">10.191</text>
 <rect x="344" y="365" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="363" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">26.946</text>
-<text x="1056" y="363" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.10×</text>
+<text x="980" y="363" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">28.660</text>
+<text x="1056" y="363" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.07×</text>
 <text x="1166" y="363" text-anchor="end" fill="#475569" font-size="13">du</text>
 <text x="24" y="415" font-weight="700">du</text>
 <text x="78" y="415" fill="#334155">tree_b_1t</text>
 <rect x="228" y="398" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="414.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="392" width="142.41" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="392" width="146.39" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="398" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="415" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">11.127</text>
-<rect x="344" y="405" width="150.88" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="415" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">11.789</text>
+<text x="784" y="415" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">10.907</text>
+<rect x="344" y="405" width="155.63" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="415" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">11.596</text>
 <rect x="344" y="417" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="415" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">26.566</text>
+<text x="980" y="415" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">25.333</text>
 <text x="1056" y="415" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.06×</text>
 <text x="1166" y="415" text-anchor="end" fill="#475569" font-size="13">du</text>
 <rect y="436" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="467" font-weight="700">fd</text>
 <text x="78" y="467" fill="#334155">tree_ext</text>
 <rect x="228" y="450" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="466.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="444" width="151.10" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="444" width="169.13" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="450" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="467" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">7.895</text>
-<rect x="344" y="457" width="162.63" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="467" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.497</text>
+<text x="784" y="467" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">7.767</text>
+<rect x="344" y="457" width="184.94" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="467" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.492</text>
 <rect x="344" y="469" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="467" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">17.764</text>
-<text x="1056" y="467" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.08×</text>
+<text x="980" y="467" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">15.613</text>
+<text x="1056" y="467" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.09×</text>
 <text x="1166" y="467" text-anchor="end" fill="#475569" font-size="13">fd</text>
 <text x="24" y="519" font-weight="700">fd</text>
 <text x="78" y="519" fill="#334155">tree_match</text>
 <rect x="228" y="502" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="518.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="496" width="157.58" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="496" width="164.79" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="502" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="519" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">7.717</text>
-<rect x="344" y="509" width="170.17" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="519" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.333</text>
+<text x="784" y="519" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">7.702</text>
+<rect x="344" y="509" width="174.49" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="519" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.155</text>
 <rect x="344" y="521" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="519" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">16.650</text>
-<text x="1056" y="519" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.08×</text>
+<text x="980" y="519" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">15.890</text>
+<text x="1056" y="519" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.06×</text>
 <text x="1166" y="519" text-anchor="end" fill="#475569" font-size="13">fd</text>
 <rect y="540" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="571" font-weight="700">grep</text>
 <text x="78" y="571" fill="#334155">log_count_1t</text>
 <rect x="228" y="554" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="570.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="548" width="281.28" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="548" width="284.33" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="554" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="571" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">9.879</text>
-<rect x="344" y="561" width="303.18" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="571" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">10.648</text>
+<text x="784" y="571" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">10.125</text>
+<rect x="344" y="561" width="302.87" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="571" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">10.785</text>
 <rect x="344" y="573" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="571" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">11.941</text>
-<text x="1056" y="571" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.08×</text>
+<text x="980" y="571" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">12.107</text>
+<text x="1056" y="571" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.07×</text>
 <text x="1166" y="571" text-anchor="end" fill="#475569" font-size="13">rg</text>
 <text x="24" y="623" font-weight="700">grep</text>
 <text x="78" y="623" fill="#334155">log_regex_1t</text>
 <rect x="228" y="606" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="622.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="600" width="115.02" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="600" width="110.97" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="606" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="623" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">20.021</text>
-<rect x="344" y="613" width="128.99" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="623" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">22.453</text>
+<text x="784" y="623" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">20.539</text>
+<rect x="344" y="613" width="111.17" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="623" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">20.575</text>
 <rect x="344" y="625" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="623" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">59.183</text>
-<text x="1056" y="623" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.12×</text>
+<text x="980" y="623" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">62.929</text>
+<text x="1056" y="623" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.00×</text>
 <text x="1166" y="623" text-anchor="end" fill="#475569" font-size="13">rg</text>
 <rect y="644" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="675" font-weight="700">grep</text>
 <text x="78" y="675" fill="#334155">tree_count_1t</text>
 <rect x="228" y="658" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="674.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="652" width="292.92" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="652" width="295.91" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="658" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="675" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">100.158</text>
-<rect x="344" y="665" width="300.65" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="675" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">102.800</text>
+<text x="784" y="675" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">90.242</text>
+<rect x="344" y="665" width="297.71" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="675" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">90.792</text>
 <rect x="344" y="677" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="675" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">116.255</text>
-<text x="1056" y="675" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.03×</text>
+<text x="980" y="675" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">103.688</text>
+<text x="1056" y="675" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.01×</text>
 <text x="1166" y="675" text-anchor="end" fill="#475569" font-size="13">rg</text>
 <text x="24" y="727" font-weight="700">hash</text>
 <text x="78" y="727" fill="#334155">sha256_log50m</text>
 <rect x="228" y="710" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="726.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="705" width="57.19" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="727" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">35.213</text>
-<rect x="344" y="716" width="52.87" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
+<rect x="344" y="705" width="59.85" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
+<text x="784" y="727" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">33.333</text>
+<rect x="344" y="716" width="56.67" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
 <rect x="798" y="710" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="727" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">32.551</text>
+<text x="882" y="727" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">31.561</text>
 <rect x="344" y="729" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="727" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">209.347</text>
-<text x="1056" y="727" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.92×</text>
+<text x="980" y="727" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">189.371</text>
+<text x="1056" y="727" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.95×</text>
 <text x="1166" y="727" text-anchor="end" fill="#475569" font-size="13">sha256sum</text>
 <rect y="748" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="779" font-weight="700">hash</text>
 <text x="78" y="779" fill="#334155">sha256_batch</text>
 <rect x="228" y="762" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="778.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="757" width="51.39" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="779" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">76.192</text>
-<rect x="344" y="768" width="47.08" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
+<rect x="344" y="757" width="59.88" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
+<text x="784" y="779" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">74.270</text>
+<rect x="344" y="768" width="55.79" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
 <rect x="798" y="762" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="779" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">69.789</text>
+<text x="882" y="779" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">69.190</text>
 <rect x="344" y="781" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="779" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">504.046</text>
-<text x="1056" y="779" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.92×</text>
+<text x="980" y="779" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">421.688</text>
+<text x="1056" y="779" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.93×</text>
 <text x="1166" y="779" text-anchor="end" fill="#475569" font-size="13">sha256sum</text>
 <text x="24" y="831" font-weight="700">hash</text>
 <text x="78" y="831" fill="#334155">blake3_log50m</text>
 <rect x="228" y="814" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="830.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
 <rect x="344" y="809" width="340.00" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="831" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">46.189</text>
-<rect x="344" y="820" width="231.08" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
+<text x="784" y="831" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">44.912</text>
+<rect x="344" y="820" width="229.59" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
 <rect x="798" y="814" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="831" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">31.391</text>
-<rect x="344" y="833" width="301.01" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="831" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">40.892</text>
+<text x="882" y="831" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">30.328</text>
+<rect x="344" y="833" width="313.37" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
+<text x="980" y="831" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">41.395</text>
 <text x="1056" y="831" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.68×</text>
 <text x="1166" y="831" text-anchor="end" fill="#475569" font-size="13">b3sum</text>
 <rect y="852" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="883" font-weight="700">jq</text>
 <text x="78" y="883" fill="#334155">ndjson_levels</text>
 <rect x="228" y="866" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="882.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="860" width="21.71" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="860" width="22.49" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="866" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="883" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">21.768</text>
-<rect x="344" y="873" width="36.13" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="883" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">36.237</text>
+<text x="784" y="883" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">19.516</text>
+<rect x="344" y="873" width="30.60" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="883" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">26.552</text>
 <rect x="344" y="885" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="883" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">340.963</text>
-<text x="1056" y="883" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.66×</text>
+<text x="980" y="883" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">295.011</text>
+<text x="1056" y="883" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.36×</text>
 <text x="1166" y="883" text-anchor="end" fill="#475569" font-size="13">jq</text>
 <text x="24" y="935" font-weight="700">jq</text>
 <text x="78" y="935" fill="#334155">ndjson_select</text>
 <rect x="228" y="918" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="934.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="912" width="22.62" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="912" width="21.69" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="918" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="935" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">31.074</text>
-<rect x="344" y="925" width="31.28" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="935" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">42.960</text>
+<text x="784" y="935" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">20.208</text>
+<rect x="344" y="925" width="27.81" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="935" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">25.903</text>
 <rect x="344" y="937" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="935" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">467.021</text>
-<text x="1056" y="935" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.38×</text>
+<text x="980" y="935" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">316.727</text>
+<text x="1056" y="935" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.28×</text>
 <text x="1166" y="935" text-anchor="end" fill="#475569" font-size="13">jq</text>
 <rect y="956" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="987" font-weight="700">jq</text>
 <text x="78" y="987" fill="#334155">json_array_select</text>
-<rect x="228" y="970" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="986.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="965" width="28.83" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="987" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">40.899</text>
-<rect x="344" y="976" width="26.57" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
-<rect x="798" y="970" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="987" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">37.700</text>
+<rect x="228" y="970" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="986.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
+<rect x="344" y="964" width="24.63" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="700" y="970" width="90" height="24" rx="5" fill="#e0f2fe"/>
+<text x="784" y="987" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">20.744</text>
+<rect x="344" y="977" width="28.72" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="987" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">24.192</text>
 <rect x="344" y="989" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="987" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">482.362</text>
-<text x="1056" y="987" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.92×</text>
+<text x="980" y="987" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">286.378</text>
+<text x="1056" y="987" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.17×</text>
 <text x="1166" y="987" text-anchor="end" fill="#475569" font-size="13">jq</text>
 <text x="24" y="1039" font-weight="700">sed</text>
 <text x="78" y="1039" fill="#334155">log_sub</text>
 <rect x="228" y="1022" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1038.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1016" width="35.92" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1016" width="34.88" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1022" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1039" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">25.441</text>
-<rect x="344" y="1029" width="38.43" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1039" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">27.221</text>
+<text x="784" y="1039" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">19.179</text>
+<rect x="344" y="1029" width="35.31" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1039" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">19.412</text>
 <rect x="344" y="1041" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1039" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">240.807</text>
-<text x="1056" y="1039" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.07×</text>
+<text x="980" y="1039" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">186.929</text>
+<text x="1056" y="1039" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.01×</text>
 <text x="1166" y="1039" text-anchor="end" fill="#475569" font-size="13">sed</text>
 <rect y="1060" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="1091" font-weight="700">sed</text>
 <text x="78" y="1091" fill="#334155">log_delete</text>
-<rect x="228" y="1074" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="1090.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="1069" width="47.97" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="1091" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">30.242</text>
-<rect x="344" y="1080" width="39.39" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
-<rect x="798" y="1074" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="1091" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">24.834</text>
+<rect x="228" y="1074" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1090.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
+<rect x="344" y="1068" width="34.48" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="700" y="1074" width="90" height="24" rx="5" fill="#e0f2fe"/>
+<text x="784" y="1091" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">17.346</text>
+<rect x="344" y="1081" width="36.32" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1091" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">18.272</text>
 <rect x="344" y="1093" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1091" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">214.370</text>
-<text x="1056" y="1091" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.82×</text>
+<text x="980" y="1091" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">171.062</text>
+<text x="1056" y="1091" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.05×</text>
 <text x="1166" y="1091" text-anchor="end" fill="#475569" font-size="13">sed</text>
 <text x="24" y="1143" font-weight="700">sed</text>
 <text x="78" y="1143" fill="#334155">log_filter</text>
 <rect x="228" y="1126" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1142.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1120" width="33.34" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1120" width="33.69" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1126" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1143" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">9.743</text>
-<rect x="344" y="1133" width="41.48" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1143" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">12.122</text>
+<text x="784" y="1143" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">9.126</text>
+<rect x="344" y="1133" width="41.19" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1143" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">11.156</text>
 <rect x="344" y="1145" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1143" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">99.366</text>
-<text x="1056" y="1143" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.24×</text>
+<text x="980" y="1143" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">92.088</text>
+<text x="1056" y="1143" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.22×</text>
 <text x="1166" y="1143" text-anchor="end" fill="#475569" font-size="13">sed</text>
 <rect y="1164" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="1195" font-weight="700">sed</text>
 <text x="78" y="1195" fill="#334155">log_ere_multi</text>
 <rect x="228" y="1178" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1194.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1172" width="31.81" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1172" width="32.56" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1178" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1195" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">65.164</text>
-<rect x="344" y="1185" width="51.08" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1195" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">104.637</text>
+<text x="784" y="1195" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">52.937</text>
+<rect x="344" y="1185" width="45.45" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1195" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">73.893</text>
 <rect x="344" y="1197" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1195" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">696.472</text>
-<text x="1056" y="1195" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.61×</text>
+<text x="980" y="1195" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">552.765</text>
+<text x="1056" y="1195" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.40×</text>
 <text x="1166" y="1195" text-anchor="end" fill="#475569" font-size="13">sed</text>
 <text x="24" y="1247" font-weight="700">sort</text>
 <text x="78" y="1247" fill="#334155">lex_1t</text>
-<rect x="228" y="1230" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="1246.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="1225" width="121.58" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="1247" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">72.544</text>
-<rect x="344" y="1236" width="106.57" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
-<rect x="798" y="1230" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="1247" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">63.588</text>
+<rect x="228" y="1230" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1246.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
+<rect x="344" y="1224" width="96.99" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="700" y="1230" width="90" height="24" rx="5" fill="#e0f2fe"/>
+<text x="784" y="1247" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">51.594</text>
+<rect x="344" y="1237" width="100.26" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1247" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">53.335</text>
 <rect x="344" y="1249" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1247" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">202.868</text>
-<text x="1056" y="1247" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.88×</text>
+<text x="980" y="1247" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">180.872</text>
+<text x="1056" y="1247" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.03×</text>
 <text x="1166" y="1247" text-anchor="end" fill="#475569" font-size="13">sort</text>
 <rect y="1268" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="1299" font-weight="700">sort</text>
 <text x="78" y="1299" fill="#334155">numeric_1t</text>
 <rect x="228" y="1282" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1298.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1276" width="16.41" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1276" width="15.12" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1282" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1299" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">14.362</text>
-<rect x="344" y="1289" width="25.41" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1299" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">22.233</text>
+<text x="784" y="1299" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">11.262</text>
+<rect x="344" y="1289" width="24.52" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1299" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">18.270</text>
 <rect x="344" y="1301" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1299" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">297.502</text>
-<text x="1056" y="1299" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.55×</text>
+<text x="980" y="1299" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">253.309</text>
+<text x="1056" y="1299" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.62×</text>
 <text x="1166" y="1299" text-anchor="end" fill="#475569" font-size="13">sort</text>
 <text x="24" y="1351" font-weight="700">sort</text>
 <text x="78" y="1351" fill="#334155">unique_1t</text>
 <rect x="228" y="1334" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1350.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1328" width="23.36" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1328" width="23.78" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1334" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1351" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">10.624</text>
-<rect x="344" y="1341" width="44.04" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1351" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">20.030</text>
+<text x="784" y="1351" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">9.774</text>
+<rect x="344" y="1341" width="43.99" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1351" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">18.077</text>
 <rect x="344" y="1353" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1351" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">154.639</text>
-<text x="1056" y="1351" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.89×</text>
+<text x="980" y="1351" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">139.729</text>
+<text x="1056" y="1351" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.85×</text>
 <text x="1166" y="1351" text-anchor="end" fill="#475569" font-size="13">sort</text>
 <rect y="1372" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="1403" font-weight="700">sort</text>
 <text x="78" y="1403" fill="#334155">reverse_1t</text>
 <rect x="228" y="1386" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1402.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1380" width="28.69" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1380" width="30.16" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1386" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1403" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">13.218</text>
-<rect x="344" y="1393" width="36.89" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1403" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">16.997</text>
+<text x="784" y="1403" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">14.125</text>
+<rect x="344" y="1393" width="34.70" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1403" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">16.254</text>
 <rect x="344" y="1405" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1403" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">156.642</text>
-<text x="1056" y="1403" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.29×</text>
+<text x="980" y="1403" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">159.246</text>
+<text x="1056" y="1403" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.15×</text>
 <text x="1166" y="1403" text-anchor="end" fill="#475569" font-size="13">sort</text>
 <text x="24" y="1455" font-weight="700">wc</text>
 <text x="78" y="1455" fill="#334155">log_lines</text>
 <rect x="228" y="1438" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="1454.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
-<rect x="344" y="1433" width="177.06" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
-<text x="784" y="1455" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.057</text>
-<rect x="344" y="1444" width="171.05" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
+<rect x="344" y="1433" width="114.53" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
+<text x="784" y="1455" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">8.378</text>
+<rect x="344" y="1444" width="103.12" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
 <rect x="798" y="1438" width="90" height="24" rx="5" fill="#ffe4e6"/>
-<text x="882" y="1455" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">7.784</text>
+<text x="882" y="1455" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">7.544</text>
 <rect x="344" y="1457" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1455" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">15.472</text>
-<text x="1056" y="1455" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.97×</text>
+<text x="980" y="1455" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">24.872</text>
+<text x="1056" y="1455" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.90×</text>
 <text x="1166" y="1455" text-anchor="end" fill="#475569" font-size="13">wc</text>
 <rect y="1476" width="1190" height="52" fill="#f8fafc"/>
 <text x="24" y="1507" font-weight="700">wc</text>
 <text x="78" y="1507" fill="#334155">log_chars</text>
 <rect x="228" y="1490" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1506.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1484" width="262.66" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
+<rect x="344" y="1484" width="320.73" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
 <rect x="700" y="1490" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1507" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">3.006</text>
-<rect x="344" y="1497" width="274.43" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1507" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">3.141</text>
+<text x="784" y="1507" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">6.032</text>
+<rect x="344" y="1497" width="329.78" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
+<text x="882" y="1507" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">6.203</text>
 <rect x="344" y="1509" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1507" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">3.891</text>
-<text x="1056" y="1507" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.04×</text>
+<text x="980" y="1507" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">6.395</text>
+<text x="1056" y="1507" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.03×</text>
 <text x="1166" y="1507" text-anchor="end" fill="#475569" font-size="13">wc</text>
 <text x="24" y="1559" font-weight="700">wc</text>
 <text x="78" y="1559" fill="#334155">tsv_words</text>
-<rect x="228" y="1542" width="96" height="24" rx="12.0" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/><text x="276.0" y="1558.0" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">Lyren</text>
-<rect x="344" y="1536" width="65.70" height="9" rx="2.5" fill="#0369a1" opacity="1"/>
-<rect x="700" y="1542" width="90" height="24" rx="5" fill="#e0f2fe"/>
-<text x="784" y="1559" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">4.894</text>
-<rect x="344" y="1549" width="72.01" height="7" rx="2.5" fill="#be3a50" opacity="0.35"/>
-<text x="882" y="1559" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">5.364</text>
+<rect x="228" y="1542" width="96" height="24" rx="12.0" fill="#ffe4e6" stroke="#be3a50" stroke-width="1"/><text x="276.0" y="1558.0" fill="#be3a50" font-size="11.5" font-weight="700" text-anchor="middle">Blood</text>
+<rect x="344" y="1537" width="95.73" height="7" rx="2.5" fill="#0369a1" opacity="0.35"/>
+<text x="784" y="1559" fill="#0369a1" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">13.446</text>
+<rect x="344" y="1548" width="74.94" height="9" rx="2.5" fill="#be3a50" opacity="1"/>
+<rect x="798" y="1542" width="90" height="24" rx="5" fill="#ffe4e6"/>
+<text x="882" y="1559" fill="#be3a50" text-anchor="end" font-family="monospace" font-weight="700" opacity="1">10.525</text>
 <rect x="344" y="1561" width="340.00" height="7" rx="2.5" fill="#64748b" opacity="0.35"/>
-<text x="980" y="1559" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">25.326</text>
-<text x="1056" y="1559" fill="#15803d" text-anchor="end" font-family="monospace" font-weight="700">1.10×</text>
+<text x="980" y="1559" fill="#64748b" text-anchor="end" font-family="monospace" font-weight="400" opacity="0.72">47.754</text>
+<text x="1056" y="1559" fill="#b91c1c" text-anchor="end" font-family="monospace" font-weight="600">0.78×</text>
 <text x="1166" y="1559" text-anchor="end" fill="#475569" font-size="13">wc</text>
 <text x="24" y="1604" fill="#64748b" font-size="12.5">vs Blood = Blood / Lyren (&gt; 1.00× means Lyren is faster). Raw samples and MADs are in the JSON report.</text>
 </g></svg>
