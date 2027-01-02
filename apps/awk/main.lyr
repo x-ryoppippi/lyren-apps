@@ -14,7 +14,7 @@ let env.std.(
   fs,
   host.(
     argument, exit, failure, gather_input, io_error, print, print_error, reason,
-    success, write_output
+    success, write_output,
   ),
   vec,
 )
@@ -50,12 +50,12 @@ let comparison := (
 let condition := (
   left  : operand,
   op    : comparison,
-  right : operand
+  right : operand,
 )
 
 let program := (
   body   : action,
-  finish : action
+  finish : action,
 )
 
 let at : bytes -> u32 -> u8 :=
@@ -146,7 +146,7 @@ let term : bytes -> u32 -> bytes -> (operand, u32) / fail problem, diverge :=
     )
     | _ when (0 < slice.len name) ∧ (same b i name 0 = true) -> (
       total,
-      spaces b (i + slice.len name)
+      spaces b (i + slice.len name),
     )
     | _ when same b i (str.bytes "NR") 0 -> (ordinal, spaces b (i + 2))
     | _                                  -> fail syntax
@@ -541,7 +541,7 @@ let bounds_rest : bytes -> u32 -> u8 -> u32 -> (u32, u32) / diverge :=
   )
   | src pos sep need when pos < slice.len src -> (
     seek src pos sep (need + 1),
-    line_end src pos
+    line_end src pos,
   )
   | _ pos _ _ -> (pos, pos)
 

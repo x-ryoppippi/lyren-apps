@@ -13,7 +13,7 @@ let env.std.(
   fs, fs.path,
   host.(
     argument, exit, failure, io_error, no_directory, print, reason, success, warn,
-    write_output
+    write_output,
   ),
   num.u32, regex, regex.code, regex.flow, regex.states, regex.syntax, regex.tree, text,
   text.ascii, text.builder,
@@ -141,12 +141,12 @@ let filters := (
   links       : bool,
   others      : bool,
   tag         : u32,
-  needle      : string
+  needle      : string,
 )
 
 let pattern := (
   later   : bool,
-  machine : states.machine
+  machine : states.machine,
 )
 
 let compile : str -> pattern / alloc, fail oom, fail regex.problem, state, diverge :=
@@ -256,7 +256,7 @@ let search :
       links       := ¬has_type ∨ want_l,
       others      := ¬has_type,
       tag         := tag,
-      needle      := pat
+      needle      := pat,
     );
     let expr := match tag with
       | 4 -> string.view form

@@ -99,13 +99,13 @@ let is_flag : bytes -> bool :=
 let row := (
   start : u32,
   stop  : u32,
-  key   : u32
+  key   : u32,
 )
 
 let lex_row := (
   start : u32,
   stop  : u32,
-  key   : u64
+  key   : u64,
 )
 
 let bswap32 : u32 -> u32 :=
@@ -1134,7 +1134,7 @@ let scatter_key4 :
     spare[at] := lex_row (
       start := item.start,
       stop  := item.stop,
-      key   := (load_key64 data (item.start + next_depth) item.stop)
+      key   := (load_key64 data (item.start + next_depth) item.stop),
     );
     bins[k] := at + 1;
     scatter_key4 data next_depth s0 s1 s2 s3 (i + 1) hi rows spare bins
@@ -1235,7 +1235,7 @@ let scatter_key2_pre :
     spare[at0] := lex_row (
       start := it0.start,
       stop  := it0.stop,
-      key   := (load_key64 data (it0.start + next_depth) it0.stop)
+      key   := (load_key64 data (it0.start + next_depth) it0.stop),
     );
     bins[k0] := at0 + 1;
     let it1 := rows[i + 1];
@@ -1245,7 +1245,7 @@ let scatter_key2_pre :
     spare[at1] := lex_row (
       start := it1.start,
       stop  := it1.stop,
-      key   := (load_key64 data (it1.start + next_depth) it1.stop)
+      key   := (load_key64 data (it1.start + next_depth) it1.stop),
     );
     bins[k1] := at1 + 1;
     let it2 := rows[i + 2];
@@ -1255,7 +1255,7 @@ let scatter_key2_pre :
     spare[at2] := lex_row (
       start := it2.start,
       stop  := it2.stop,
-      key   := (load_key64 data (it2.start + next_depth) it2.stop)
+      key   := (load_key64 data (it2.start + next_depth) it2.stop),
     );
     bins[k2] := at2 + 1;
     let it3 := rows[i + 3];
@@ -1265,7 +1265,7 @@ let scatter_key2_pre :
     spare[at3] := lex_row (
       start := it3.start,
       stop  := it3.stop,
-      key   := (load_key64 data (it3.start + next_depth) it3.stop)
+      key   := (load_key64 data (it3.start + next_depth) it3.stop),
     );
     bins[k3] := at3 + 1;
     scatter_key2_pre data next_depth shift (i + 4) hi rows spare bins
@@ -1278,7 +1278,7 @@ let scatter_key2_pre :
     spare[at] := lex_row (
       start := item.start,
       stop  := item.stop,
-      key   := (load_key64 data (item.start + next_depth) item.stop)
+      key   := (load_key64 data (item.start + next_depth) item.stop),
     );
     bins[k] := at + 1;
     scatter_key2_pre data next_depth shift (i + 1) hi rows spare bins
@@ -1788,7 +1788,7 @@ let decimal := (
   first    : u32,
   point    : u32,
   fraction : u32,
-  last     : u32
+  last     : u32,
 )
 
 let skip_zero : bytes -> u32 -> u32 / fail bounds, diverge :=
@@ -1821,7 +1821,7 @@ let parse : bytes -> u32 -> decimal / fail bounds, diverge :=
       first    := first,
       point    := point,
       fraction := fraction,
-      last     := last
+      last     := last,
     )
   )
 

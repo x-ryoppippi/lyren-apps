@@ -17,16 +17,16 @@ let env.std.(
   fs, fs.path,
   host.(
     argument, exit, failure, io_error, named, print, read_input_into, reason, success,
-    warn, write_output
+    warn, write_output,
   ),
   regex.flow, regex.syntax,
   regex.tree.(
     both, either, group, letters, message, nothing, place, problem, regular, repeat,
-    tried, tree
+    tried, tree,
   ),
   regex.code.(
     accepts, class_of, code, done, fork, into_at, note, pass, probe, starts_text,
-    step_at, take
+    step_at, take,
   ),
   regex.states, text, text.builder,
 )
@@ -80,7 +80,7 @@ let compiled := (
   anchor   : vec u8,
   adist    : u32,
   machine  : states.machine,
-  masks    : vec u8
+  masks    : vec u8,
 )
 
 let same_u32 : u32 -> u32 -> bool :=
@@ -582,7 +582,7 @@ let compile : str -> compiled / alloc, fail oom, fail problem, state, diverge :=
       anchor   := aber,
       adist    := adist,
       machine  := states.machine_in desk c,
-      masks    := vec.empty_in desk ()
+      masks    := vec.empty_in desk (),
     )
   )
 

@@ -16,7 +16,7 @@ let env.std.(
   fs,
   host.(
     argument, print, exit, success, failure, warn, write_output, read_input_into,
-    io_error, reason, missing, directory
+    io_error, reason, missing, directory,
   ),
   num.u64, text, vec,
 )
@@ -27,7 +27,7 @@ let pattern := (
   prefix  : string,
   low     : u8,
   high    : u8,
-  capture : bool
+  capture : bool,
 )
 
 let command := (
@@ -146,7 +146,7 @@ let compile : bytes -> bool -> result pattern string / diverge, alloc, fail oom 
                     prefix  := part data 0 i,
                     low     := a,
                     high    := b,
-                    capture := true
+                    capture := true,
                   )
                 )
               | _                         -> err "unsupported class or prefix"
@@ -190,7 +190,7 @@ let parse_op :
                 op      := op,
                 needle := pattern (prefix := "", low := 0, high := 0, capture := false),
                 replacement := "",
-                global      := false
+                global      := false,
               )
             )
           | _                -> err "extra characters after command"
@@ -221,7 +221,7 @@ let parse_op :
                     op          := op,
                     needle      := pat,
                     replacement := part data (mid + 1) end,
-                    global      := is_global end n
+                    global      := is_global end n,
                   )
                 )
       )
@@ -347,7 +347,7 @@ let replace :
 
 let output := (
   data    : vec u8,
-  pending : bool
+  pending : bool,
 )
 
 let emit : bytes -> bool -> mut output -> () / alloc, fail oom, state :=
@@ -438,7 +438,7 @@ let buffers := (
   out    : output,
   bulk   : bool,
   hoist  : bool,
-  number : u32
+  number : u32,
 )
 
 let has_byte : bytes -> u32 -> u8 -> bool :=
@@ -1053,7 +1053,7 @@ let stream :
                     out    := output (data := vec.empty_in desk (), pending := false),
                     bulk   := is_bulk,
                     hoist  := can_hoist cmds quiet,
-                    number := 1
+                    number := 1,
                   )
                 );
                 read_chunks more cmds quiet data buf
@@ -1067,7 +1067,7 @@ let stream :
                 out    := output (data := vec.empty_in desk (), pending := false),
                 bulk   := is_bulk,
                 hoist  := can_hoist cmds quiet,
-                number := 1
+                number := 1,
               )
             );
             read_chunks more cmds quiet data buf
@@ -1081,7 +1081,7 @@ let stream :
             out    := output (data := vec.empty_in desk (), pending := false),
             bulk   := is_bulk,
             hoist  := can_hoist cmds quiet,
-            number := 1
+            number := 1,
           )
         );
         read_chunks more cmds quiet data buf

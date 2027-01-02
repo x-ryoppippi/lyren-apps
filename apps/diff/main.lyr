@@ -227,7 +227,7 @@ let edit := (
   b  : u32,
   x  : u32,
   y  : u32,
-  at : u32
+  at : u32,
 )
 
 let bytes_eq_tail : bytes -> bytes -> u32 -> bool :=
@@ -579,19 +579,19 @@ let render :
 // Vector-backed Myers fallback so ldiff lowers directly through Coda without lists.
 let span := (
   line  : u32,
-  count : u32
+  count : u32,
 )
 
 let change := (
   before : span,
-  after  : span
+  after  : span,
 )
 
 let box := (
   top    : u32,
   bottom : u32,
   left   : u32,
-  right  : u32
+  right  : u32,
 )
 
 let meeting := (
@@ -831,13 +831,13 @@ let solve_stack :
             top    := mr,
             bottom := inner.bottom,
             left   := mc,
-            right  := inner.right
+            right  := inner.right,
           );
           let above := box (
             top    := inner.top,
             bottom := mr,
             left   := inner.left,
-            right  := mc
+            right  := mc,
           );
           match vec.push below stack with
             | err _ -> fail (oom ())
